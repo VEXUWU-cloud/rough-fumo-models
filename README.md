@@ -6,6 +6,10 @@
 - 仓库：https://github.com/VEXUWU-cloud/rough-fumo-models
 - 许可：CC BY 4.0（见下）
 
+![三只 fumo 合影](preview.jpg)
+
+四视图（前 / 右 / 后 / 左）：[preview_turnaround.jpg](preview_turnaround.jpg)
+
 ## 文件
 
 | 文件 | 角色 | 三角面 | 尺寸 宽×深×高 (cm) | 贴图 | 大小 |
