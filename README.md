@@ -21,21 +21,6 @@
 - 格式：glTF 2.0 二进制（`.glb`），几何体 + 法线 + UV + 贴图全部内嵌，单文件可用。
 - 预览：`preview.jpg`（三只合影）、`preview_turnaround.jpg`（每只 前 / 右 / 后 / 左 四视图）。
 
-## 坐标与朝向（已统一）
-
-- **Y 轴向上**，**正面朝 +Z**（glTF / Three.js / Babylon.js 默认约定）。
-- 在 Blender 中导入后：Z 轴向上，**正面朝 -Y**（相机放在 -Y 看向 +Y 即看到正脸）。
-- 单位：**米**，按实物比例缩放（琪露诺约 20 cm 高）；原点在脚底中心（脚底 z=0 / y=0，XY 居中）。
-- 所有变换已应用烘焙进网格，节点无旋转/缩放/位移偏差，可直接实例化摆放。
-- 原始 OBJ 朝向不一致：`hero_cirno` 原脸朝 -X，已绕竖轴 +90° 修正；`hero_reimu`、`hero_remilia` 原本即朝 +Z。
-
-## 在常见软件里用
-
-- **Blender**：文件 → 导入 → glTF 2.0。默认导入后正脸朝 -Y，想让它朝 +Y 可整体绕 Z 转 180°。
-- **Three.js**：`GLTFLoader` 直接加载，模型正面即 +Z；`lookAt()`/`rotation.y += ...` 按常规使用。
-- **Unity / Unreal**：Unity 导入后为 Y-up 右手系，正面 +Z；Unreal 导入时勾选转换坐标系即可。
-- **Sketchfab / 模之屋**：直接上传 `.glb`，封面用 `preview.jpg`；Sketchfab 会自动识别 +Z 正面。
-
 ## 来源、授权与署名
 
 - 这是**东方 Project 二次创作同人作品**，非官方制品。
@@ -48,11 +33,9 @@
 署名示例：
 
 ```
-主角三只 fumo 3D 模型（hero_cirno / hero_reimu / hero_remilia）
 作者：VEXUWU-cloud（https://github.com/VEXUWU-cloud）
 来源：https://github.com/VEXUWU-cloud/rough-fumo-models
 许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）
-说明：东方 Project 同人作品；AI 辅助生成的 fumo 风格 3D 模型，非官方制品。
 ```
 
 ## 已知说明
