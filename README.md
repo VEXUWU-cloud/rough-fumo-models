@@ -1,4 +1,4 @@
-# 粗糙 fumo 模型 · Rough fumo 3D models（hero_cirno / hero_reimu / hero_remilia）
+# 粗糙 fumo 模型 · Rough fumo 3D models（rough_cirno / rough_reimu / rough_remilia）
 
 东方 Project 同人 3D 模型：琪露诺、博丽灵梦、蕾米莉亚·斯卡蕾特的 fumo 风格玩偶。
 模型为 AI 3D 生成（Tripo）后人工修整、统一规范化导出，免费公开分享。
@@ -14,9 +14,9 @@
 
 | 文件 | 角色 | 三角面 | 尺寸 宽×深×高 (cm) | 贴图 | 大小 |
 | --- | --- | ---: | --- | --- | ---: |
-| `hero_cirno.glb` | 琪露诺 | 9,550 | 16.1 × 11.4 × 20.0 | 4096×4096 JPEG（内嵌） | 1.0 MB |
-| `hero_reimu.glb` | 博丽灵梦 | 9,585 | 20.0 × 14.0 × 16.0 | 4096×4096 JPEG（内嵌） | 1.3 MB |
-| `hero_remilia.glb` | 蕾米莉亚 | 9,095 | 16.7 × 14.0 × 19.5 | 2048×2048 JPEG（内嵌） | 0.8 MB |
+| `rough_cirno.glb` | 琪露诺 | 9,550 | 16.1 × 11.4 × 20.0 | 4096×4096 JPEG（内嵌） | 1.0 MB |
+| `rough_reimu.glb` | 博丽灵梦 | 9,585 | 20.0 × 14.0 × 16.0 | 4096×4096 JPEG（内嵌） | 1.3 MB |
+| `rough_remilia.glb` | 蕾米莉亚 | 9,095 | 16.7 × 14.0 × 19.5 | 2048×2048 JPEG（内嵌） | 0.8 MB |
 
 - 格式：glTF 2.0 二进制（`.glb`），几何体 + 法线 + UV + 贴图全部内嵌，单文件可用。
 - 预览：`preview.jpg`（三只合影）、`preview_turnaround.jpg`（每只 前 / 右 / 后 / 左 四视图）。
